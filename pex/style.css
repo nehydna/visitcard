@@ -21,10 +21,11 @@ body {
 }
 
 a {
-  padding: 0 8px;
+  padding: 0 0px;
   color: #fff;
   text-decoration: none;
   white-space: nowrap;
+  margin: 0 8px;
 }
 
 a:hover {
