@@ -20,16 +20,16 @@
         margin-top: 10%;
         margin-bottom: 10%; 
     }
-    .absolute h2 {
+    .explorer__absolute h2 {
         font-size: 4vw;
         margin-bottom: 0;
     }
-    .text {
+    .explorer__text {
         margin-top: 0;
         padding-top: 0;
         font-size: 1.2em;
     }
-     .absolute {
+     .explorer__absolute {
         height: 70%;
     }
 }
@@ -57,7 +57,7 @@
     border: 1px dashed rgba(87, 118, 136, 0.5);
 }
 @media (min-width: 1200px) and (max-width: 1600px) {
-    .absolute {
+    .explorer__absolute {
         height: 80%;
      }
        .explorer__text p{
@@ -68,7 +68,7 @@
 }
 
 @media screen and (min-width: 1600px){
-    .absolute {
+    .explorer__absolute {
         height: 70%;
     }
     .explorer__text p{
