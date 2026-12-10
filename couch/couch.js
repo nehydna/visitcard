@@ -1,36 +1,62 @@
 'use strict'
 
-const getClickLink = document.querySelector('.call');
-const getPopup = document.querySelector('.popup');
-const getClickButton = document.querySelector('.send-form');
-const getClosePopup = document.querySelector('.header-bottom');
-const getCloseButton = document.querySelector('.close-form');
-let getForm = document.querySelector('.form');
-let message = document.querySelector('.sent--message');
-let getPhoneNumber = document.querySelector('.user-phone');
+function init() {
+    const getClickLink = document.querySelector('.call');
+    const getPopup = document.querySelector('.popup');
+    const getCloseButton = document.querySelector('.close-form');
+    const getForm = document.querySelector('.form');
+    const message = document.querySelector('.sent--message');
+    const getPhoneNumber = document.querySelector('.user-phone');
 
-
-
-getClickLink.onclick = function() {
-getPopup.classList.toggle('popup--unavailable');  
-}
-document.addEventListener('keydown', function(evt) {
-    if(evt.keyCode === 27) {
-        evt.preventDefault();
-     getPopup.classList.add('popup--unavailable');   
+    function closePopup() {
+        if (getPopup) {
+            getPopup.classList.add('popup--unavailable');
+        }
+        if (getForm) {
+            getForm.reset();
+            if (message) {
+                message.textContent = '';
+            }
+            getForm.classList.remove('form--unavailable');
+        }
     }
-});
- getCloseButton.onclick = function(evt) {
-     getPopup.classList.add('popup--unavailable'); 
- }
 
-getClosePopup.onclick = function (evt) {
-     getPopup.classList.add('popup--unavailable');   
+    if (getClickLink && getPopup) {
+        getClickLink.addEventListener('click', function(evt) {
+            evt.preventDefault();
+            getPopup.classList.toggle('popup--unavailable');
+        });
+    }
+
+    document.addEventListener('keydown', function(evt) {
+        if (evt.key === 'Escape' && getPopup) {
+            evt.preventDefault();
+            closePopup();
+        }
+    });
+
+    if (getCloseButton && getPopup) {
+        getCloseButton.addEventListener('click', function(evt) {
+            evt.preventDefault();
+            closePopup();
+        });
+    }
+
+    document.addEventListener('click', function(evt) {
+        if (getPopup && getClickLink && !getPopup.contains(evt.target) && !getClickLink.contains(evt.target)) {
+            closePopup();
+        }
+    });
+
+    if (getForm) {
+        getForm.addEventListener('submit', function(evt) {
+            evt.preventDefault();
+            getForm.classList.add('form--unavailable');
+            if (message) {
+                message.textContent = 'Спасибо! Мы сейчас же перезвоним Вам на номер ' + getPhoneNumber.value;
+            }
+        });
+    }
 }
 
-getForm.onsubmit = function(evt) {
-  // Инструкция ниже отменяет отправку данных
-  evt.preventDefault();
- getForm.classList.add('form--unavailable');
- message.textContent = 'Спасибо! Мы сейчас же перезвоним Вам на номер ' + getPhoneNumber.value;
-};
+document.addEventListener('DOMContentLoaded', init);
