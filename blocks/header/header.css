@@ -1,18 +1,20 @@
 .header {
     width: 100%;
-     position: relative;
+    position: relative;
     overflow-y: hidden;
-      background: linear-gradient(to right, rgba(87, 118, 136, 0.5), rgba(175, 141, 112, 0.5));
+    background: linear-gradient(to right, rgba(87, 118, 136, 0.5), rgba(175, 141, 112, 0.5));
     z-index: 20;
 }
+
 .header__slider {
     position: relative;
     width: 100%;
- }
+}
+
 .header img:nth-child(1),
 .header img:nth-child(2),
 .header img:nth-child(3),
-.header img:nth-child(4){
+.header img:nth-child(4) {
     position: absolute;
     width: 100%;
     height: inherit;
@@ -28,15 +30,23 @@
     animation-play-state: running;
     animation-fill-mode: forwards;
 }
+
 .header img:nth-child(2) {
     animation-delay: 6s;
 }
+
 .header img:nth-child(3) {
-     animation-delay: 12s;
+    animation-delay: 12s;
 }
+
 .header img:nth-child(4) {
     animation-delay: 18s;
 }
+
+.header__slide {
+    animation-delay: 0;
+}
+
 @keyframes slides {
     0% {
         opacity: 0;
@@ -54,25 +64,13 @@
         opacity: 0;
     }
 }
-.header__slide {
-     animation-delay: 0;
-}
-.header__slide:nth-child (1) {
-    animation-delay: 6.0s;
-}
-.header__slide:nth-child (2) {
-    animation-delay: 12.0s;
-}
-.header__slide:nth-child (3) {
-    animation-delay: 18.0s;
-}
 
 .header__gradient {
-     position: relative;
+    position: relative;
     width: 100%;
     height: inherit;
     top: 0;
-    right:0;
+    right: 0;
     padding: 4% 0;
     background: linear-gradient(to right, rgba(87, 118, 136, 0.5), rgba(175, 141, 112, 0.5));
     box-sizing: border-box;
@@ -80,13 +78,14 @@
 }
 
 .header__title {
-     font-family: gilda-display;
+    font-family: gilda-display;
     font-size: 4em;
     color: white;
     width: 50%;
     text-align: center;
     margin: auto;
 }
+
 .header__calendar {
     display: flex;
     justify-content: space-between;
@@ -104,8 +103,9 @@
     line-height: 50px;
     font-size: 25px;
     background: #fff;
-     border-radius: 15px;
+    border-radius: 15px;
 }
+
 .link:hover {
     background-color: blue;
     color: #fff;
@@ -122,13 +122,13 @@
     }
     .link {
         font-size: 20px;
-         width: 15%;
+        width: 15%;
     }
     .link:nth-child(5) {
         display: none;
     }
 }
-     
+
 @media screen and (max-width: 700px) {
     .header__title {
         font-size: 2.2em;
@@ -138,15 +138,12 @@
         font-size: 18px;
     }
 }
-  
-     
+
 @media screen and (max-width: 580px) {
     .header__title {
         font-size: 2em;
     }
     .link {
         padding: 2%;
-        font-size: 18px;
     }
 }
-    

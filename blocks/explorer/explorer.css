@@ -1,5 +1,8 @@
 .explorer {
-    flex-basis: 955px;
+     width: 80%;
+     margin: auto;
+    display: flex;
+    align-items: center;
     position: relative;
     text-align: justify;
     background: rgba(229, 244, 248, 0.8);
@@ -13,12 +16,40 @@
    box-shadow: 15px 15px 20px rgba(181, 203, 221, 0.8),
         -15px -15px 20px rgba(181, 203, 221, 0.8);
 }
-@media screen and (max-width: 680px) {
+
+.explorer__absolute {
+    position: relative;
+    right: 5%;
+    margin-left: -300px;
+    width: 70%;
+    padding: 1% 2%;
+    background: white;
+    z-index: 2;
+    font-family: gilda-display;
+    font-size: 90%;
+    line-height: 1.1em;
+}
+.explorer__text {
+    margin-top: 2%;
+    padding: 0 1%;
+    border: 1px dashed rgba(87, 118, 136, 0.5);
+}
+@media screen and (max-width: 766px) {
+    .explorer {
+        width: 85%;
+        background: url('./../../img/abstract.png') no-repeat center / cover;
+        margin: 100px auto;
+         padding: 10% 2%;
+    }
+    .explorer img {
+        display: none;
+    }
     .abstra {
         max-width: 500px;
-        min-height: 370px;
-        margin-top: 10%;
-        margin-bottom: 10%; 
+    }
+    .explorer__absolute {
+        margin: auto;
+        right: 0;
     }
     .explorer__absolute h2 {
         font-size: 4vw;
@@ -29,37 +60,10 @@
         padding-top: 0;
         font-size: 1.2em;
     }
-     .explorer__absolute {
-        height: 70%;
-    }
-}
-.explorer__absolute {
-    position: absolute;
-    top: 25%;
-    right: 5%;
-    max-height: 50%;
-    max-width: 50%;
-    padding: 1% 2%;
-    background: white;
-    z-index: 2;
-    font-family: gilda-display;
-    font-size: 90%;
-    line-height: 1.1em;
-    overflow-y: auto;
-}
-.absolute h2{
-    margin-top: 1%;
-    margin-bottom: 3%;
-}
-.explorer__text {
-    margin-top: 2%;
-    padding: 0 1%;
-    border: 1px dashed rgba(87, 118, 136, 0.5);
+ 
 }
 @media (min-width: 1200px) and (max-width: 1600px) {
-    .explorer__absolute {
-        height: 80%;
-     }
+ 
        .explorer__text p{
         font-size: 1.4em;
         line-height: 30px;
@@ -68,9 +72,7 @@
 }
 
 @media screen and (min-width: 1600px){
-    .explorer__absolute {
-        height: 70%;
-    }
+
     .explorer__text p{
         font-size: 2em;
         line-height: 50px;

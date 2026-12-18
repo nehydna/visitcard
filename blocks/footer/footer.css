@@ -1,11 +1,11 @@
 .footer {
-      width: 100%;
-     background: linear-gradient(to right, rgba(87, 118, 136, 0.5), rgba(175, 141, 112, 0.5));
+    width: 100%;
+    background: linear-gradient(to right, rgba(87, 118, 136, 0.5), rgba(175, 141, 112, 0.5));
     padding: 5% 0;
     font-family: gilda-display;
     color: #686868;
-    
 }
+
 .footer__wrapper {
     display: flex;
     flex-wrap: wrap;
@@ -14,6 +14,7 @@
     margin: auto;
     text-align: center;
 }
+
 .contacts,
 .otherContacts,
 .sprite,
@@ -30,11 +31,16 @@
     text-decoration: none;
     font-size: 1.1em;
     line-height: 40px;
-    
 }
+
+.footer nav a:hover {
+    transition-duration: 1s;
+    color: brown;
+}
+
 @media screen and (max-width: 1024px) {
     .footer nav {
-         font-size: 1.1em;
+        font-size: 1.1em;
     }
 }
 
@@ -47,23 +53,12 @@
     }
 }
 
-
 @media screen and (max-width: 650px) {
-   
-    .meMedia, 
-    .sprite, 
-    .otherContacts, 
+    .meMedia,
+    .sprite,
+    .otherContacts,
     .contacts {
         width: 100%;
         font-size: 1.2em;
     }
- 
-}
-
-
-.footer nav a:hover {
-    transition-duration: 1s;
-    color: brown;
-    
-    
 }

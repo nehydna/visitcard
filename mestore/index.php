@@ -60,25 +60,24 @@ Template Post Type: post, page, product
           <section class="promo-wrapper"> 
              <div class="promo" >
                <section class="promo-text">
-                <div class="text-promo-one"> 
-                   <div class="fa fa-awesome"><span class="airplane"></span></div><br>
+                <div class="text-promo"> 
+                   <div class="fa fa-awesome"><span class="airplane"></span></div>
                     <b  class="small">Free Shipping</b><br>
                     <span>With €50 or more orders</span>   
                 </div>
-                <div class="text-promo-two"> 
-                   <div class="fa fa-awesome"><span></span></div><br>
-                    <b  class="small">Free Refund</b><br>
+                <div class="text-promo"> 
+                   <div class="fa fa-awesome"><span></span></div>
                     <span>100% Refund Within 3 days</span>
                 </div>
-                <div class="text-promo-three"> 
-                   <div class="fa fa-awesome"><span></span></div><br>
+                <div class="text-promo"> 
+                   <div class="fa fa-awesome"><span></span></div>
                     <b class="small">Support 24.7</b><br>
                     <span>Call us anytime you want</span>
                 </div>
                  
                 </section>
                <section class="realization">
-                  <div class="first-realisation">
+                  <article class="realisation-promo realisation-promo_girl">
                       <div class="realisation-text">
                           <h2>Fashion <span class="header-red">Carnival</span></h2>
                            <div class="realisation-description">
@@ -86,21 +85,21 @@ Template Post Type: post, page, product
                                <button type="submit"   class="realisation-button">Shop Now</button>
                              </div>
                            </div>
-                   </div>
-                   <div class="second-realisation">           <div class="realisation-text">
+                   </article>
+                   <article class="realisation-promo realisation-promo_boy">           <div class="realisation-text">
                           <h2>Fashion <span class="header-red">Carnival</span></h2>
                            <div class="realisation-description">
                                 <span>Lorem Ipsum. Proin gravida nibh velit it’s a cold world</span>
                             <button type="submit" class="realisation-button">Shop Now</button>
                           </div>
-                      </div>
+                      </article>
                 </div>
              </section>
              <section class="future-product">
                   <h3>FEATURED PRODUCTS</h3>
                   <p class="future-sign">Praesent mauris. Fusce nec tellus sed augue semper porta.</p>
                   <div class="future-wrapper">
-                          <div class="future-one">
+                          <div class="future">
                           <img src="<?php bloginfo('template_url'); ?>/mestore/image/yellowShirt.png" alt="" width="100%"><br>
                           <strong>Orange T-shirt</strong><br>Nike<br>
                           <div class="fa fa-realization-awesome">
@@ -109,14 +108,14 @@ Template Post Type: post, page, product
                          
                           <del>$74.00</del>  <b>$69.00</b>
                       </div>
-                      <div class="future-two">
+                      <div class="future">
                           <img src="<?php bloginfo('template_url'); ?>/mestore/image/greenShirt.png" alt="" width="100%">    <br><strong>Orange T-shirt</strong><br> Nike<br>
                           <div class="fa fa-realization-awesome">
                              <span class="fa-string">    </span>
                           </div> <br>
                           <del>$74.00</del>  <b>$69.00</b>
                       </div>
-                      <div class="future-three">
+                      <div class="future">
                           <img src="<?php bloginfo('template_url'); ?>/mestore/image/yellowPants.png" alt="" width="100%"><br><strong>Orange T-shirt</strong>
                           <br> Nike<br>
                           <div class="fa fa-realization-awesome">
@@ -124,7 +123,7 @@ Template Post Type: post, page, product
                           </div><br>
                           <del>$74.00</del>  <b>$69.00</b>
                       </div>
-                      <div class="future-four">
+                      <div class="future">
                          <img src="<?php bloginfo('template_url'); ?>/mestore/image/curly.png" alt="" width="100%">
                          <br><strong>Orange T-shirt</strong>
                          <br> Nike<br>
@@ -342,8 +341,8 @@ Template Post Type: post, page, product
                             <li><i class="fab fa-facebook-f"></i> <a href="#">Facebook</a></li>
                             <li><i class="fab fa-twitter"></i> <a href="#">Twitter</a></li>
                             <li><i class="fas fa-rss"></i> <a href="#">RSS</a></li>
-                            <div class="payment">Payment Methods</div>
-                       </ul>      
+                       </ul>  
+                            <div class="payment">Payment Methods</div>    
                     </div>
                 
                    <div class="under-nav">

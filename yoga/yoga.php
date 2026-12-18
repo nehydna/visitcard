@@ -57,7 +57,7 @@ Template Post Type: post, page, product
                <div class="promo-block2">
                   <img src="<?php bloginfo('template_url'); ?>/yoga/img/secondPromo.png" alt="" width="100%">
                    <h3>Anywhere Videos</h3>
-                   <p>Access world-class online yoga videos can be seen on the application & web</p>
+                    <p>Access world-class online yoga videos can be seen on the application &amp; web</p>
                </div>
                <div class="promo-block3">
                   <img src="<?php bloginfo('template_url'); ?>/yoga/img/thirdPromo.png" alt="" width="100%">
@@ -117,7 +117,7 @@ Template Post Type: post, page, product
           <section class="purchases">
                <div class="purchases-block1">
                    <ul>
-                       <li>Unlimitied Access Video</li>
+                       <li>Unlimited Access Video</li>
                        <li>Saved Videos</li>
                        <li>Ofline Access</li>
                    </ul>
@@ -129,7 +129,7 @@ Template Post Type: post, page, product
                <div class="purchases-block2">
                    <div class="best-seller">Best Seller</div>
                     <ul>
-                       <li>Unlimitied Access Video</li>
+                       <li>Unlimited Access Video</li>
                        <li>Saved Videos</li>
                        <li>Ofline Access</li>
                    </ul>
@@ -141,7 +141,7 @@ Template Post Type: post, page, product
                <div class="purchases-block3">
                    <h4>Yoga Class</h4>
                     <ul>
-                       <li>Unlimitied Access Video</li>
+                       <li>Unlimited Access Video</li>
                        <li>Saved Videos</li>
                    </ul>
                    <div class="big-text">

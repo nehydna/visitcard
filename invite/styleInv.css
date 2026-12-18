@@ -1,27 +1,34 @@
-@font-face{
-font-family: 'Gotham-Black';
-src: url("fonts/Gotham/Gotham-Black.otf") format('opentype');
+button {
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.5;
+}
+p {
+     margin: 0;
+    padding: 0;
 }
 
 @font-face{
 font-family: 'Gotham-Bold';
-src: url("fonts/Gotham/Gotham-Bold.ttf") format('truetype');
+src: url("Fonts/Gotham/Gotham-Bold.otf") format('opentype');
 }
 
 @font-face{
 font-family: 'MyriadPro-Black';
-src: url("fonts/MyriadPro-Black.ttf") format('truetype');
+src: url("Fonts/MyriadPro/MyriadPro-Black.ttf") format('truetype');
 }
 
 @font-face{
 font-family: 'Roboto-Bold';
-src: url("fonts/RobotoBold.ttf") format('truetype');
+src: url("Fonts/Roboto/Roboto-Bold.ttf") format('truetype');
 }
 
 
 html, body {
     color: #fff;
-    font-family: "Gotham", "Myriad Pro";
+    font-family: "Gotham-Bold", "MyriadPro-Black", sans-serif;
     font-size: 12px;
 }
 body {
@@ -32,8 +39,9 @@ a {
     margin: 2%;
     text-decoration: none;
     font-size: 1.1vw;
+    border-bottom: 3px solid transparent;
 }
-a:hover: {
+a:hover {
     color: #fff;
     text-decoration: none;
     border-bottom: 3px solid #11749e;
@@ -66,7 +74,7 @@ header {
 .header-top {
     justify-content: space-around;
     width: 100%;
-    height: 11vh;
+    min-height: 11vh;
     border-bottom: 1px solid #757575;
 }
 .logo {
@@ -145,7 +153,6 @@ main {
 .promo {
     flex-direction: column;
     position: relative;
-    margin-top: -10%;
     background-color: #000000;
 }
 .promo::after {
@@ -161,6 +168,7 @@ main {
 .header-two {
     padding: 10% 5%;
     text-align: center;
+    position: relative;
 }
 .two-double {
     position: relative;
@@ -172,10 +180,11 @@ main {
 .doublu-w {
     position: absolute;
     top: 9%;
-    left: 35vw;
+    left: 50%;
+    transform: translateX(-50%) scaleY(1.2);
     font-size: 10em;
     font-weight: bold;
-    transform: scaleY(1.2);
+    color: #fff;
     z-index: 0;
 }
 .promo-flex {
@@ -184,10 +193,7 @@ main {
     width: 78%;
     margin: auto;
 }
-.feature-one,
-.feature-two,
-.feature-three,
-.feature-four {
+.feature {
     position: relative;
     z-index: 3;
     width: 35%;
@@ -204,8 +210,11 @@ main {
     font-weight: bold;   
 }
 .promo-icons {
-    width: 15%;
-    padding: 15%;
+    justify-content: center;
+    display: flex;
+    align-items:center ;
+    width: 100px;
+    height: 100px;
     margin: auto;
     margin-bottom: 10%;
     border-radius: 50%;
@@ -219,14 +228,21 @@ main {
 }
 .ofer-top {
     background-color: #222; 
+  
+}
+.ofer img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
 .ofer-bottom {
+    color: black;
     background-color: #f3f3f3;  
 }
 .ofer-akita,
 .ofer-dog {
     width: 50%;
-    padding: 5% 0;
+    padding: 5% 10px;
     box-sizing: border-box;
     line-height: 25px;
 }
@@ -297,13 +313,13 @@ main {
     font-size: 0.7em;
     line-height: 15px;
 }
-.fresh-one,
-.fresh-two,
-.fresh-three,
-.fresh-four {
+.fresh {
     max-width: 25%;
     padding: 1%;
     text-align: center;
+}
+.fresh img {
+    width: 100%;
 }
 .action {
     justify-content: space-around;
@@ -311,8 +327,7 @@ main {
     background-color: #11749e;
 }
 
-.action-right,
-.action-left {
+.action-block{
     max-width: 35%;
     padding-top: 5%;
     padding-left: 8%;
@@ -320,20 +335,19 @@ main {
     text-align: justify;
     line-height: 13px;
 }
-.action-right .action-icons i {
+ .action-icons i {
     display: block;
     position: absolute;
-    left: 51%;
     font-size: 4.8em;
 }
 
-.action-left .action-icons i {
-     display: block;
-    position: absolute;
-    left: 13%;
-    font-size: 4.8em;
+.action-icons_left i{
+      left: 10%;
 }
 
+.action-icons_right i{
+     left: 50%;
+}
 
 .key {
     justify-content: space-around;
@@ -380,6 +394,9 @@ main {
     align-self: center;
     padding-left: 3%;
 }
+.key-right img{
+    width: 100%;
+}
 .team { 
     flex-direction: column;
     background-color: #fff;
@@ -398,11 +415,10 @@ main {
     text-align: center;
     z-index: 3;
 }
-.team-header h4 {
+.team-header h3 {
+    position: relative;
     margin: auto;
-    margin-top: 20%;
     margin-bottom: 0;
-    font-size: 1.3em;
 }
  .team-header .big-t {
     position: absolute;
@@ -417,25 +433,34 @@ main {
 }
 .team-bottom {
     max-width: 70%;
-    margin: auto;
-    margin-bottom: 5%;
+    margin: 5% auto;
 }
 .team-picture {
+    margin-top: 10%;
     position: relative;
+}
+.team-picture img {
+    width: 100%;
+    object-position: center;
+    object-fit: cover;
 }
 .team-absolute {
     margin: 0 5%;
     margin-top: -20%;
     padding: 3% 13%;
-    position: absolute;
+    /* position: absolute; */
+    position: relative;
+    z-index: 2;
     background-color: #fff;
+    text-align: center;
 }
 .team-absolute h3 {
     font-size: 1.1em;
     color: #11749e;
     font-weight: bold;
+    text-align: center;
 }
-.team-absolute h4{
+.team-absolute p{
     color: #222;
     text-align: center;
 }
@@ -459,7 +484,7 @@ main {
     position: absolute;
     top: 30%;
     left: 46%;
-    font-family: 'RobotoBold', Arial;
+    font-family: 'Roboto-Bold', Arial;
     font-size: 10em;
     font-weight: bold;
     color: #5d5d5b;
@@ -488,8 +513,11 @@ textarea{
 }
 input[type="text"] {
      width: 22%;
-     height: 2vw;
-    padding: 5px 2%;
+     /* высота поля = высота строки + вертикальные отступы (было height: 2vw);
+        1vw - 2.5px = прежние 2vw минус половина высоты строки и прежний отступ 5px,
+        вариант с .5lh не зависит от метрик шрифта в разных браузерах */
+    padding: calc(1vw - 2.5px) 2%;
+    padding: calc(1vw - .5lh + 5px) 2%;
 }
 textarea {
     width: 90%;
@@ -497,12 +525,6 @@ textarea {
     max-width: 100%;
 }
 
-@media screen and (max-width: 690px) {
-    input[type="text"] {
-        margin: 2% auto;
-        padding: 5px 20%;
-    }
-}
 button[type="submit"] {
     margin: 5% 40%;
     padding: 1% 4%;
@@ -535,407 +557,12 @@ button[type="submit"] {
     float: left;
     font-size: 1.3vw;
 }
+footer img {
+    width: 100%;
+}
 .footer-bee img {
-    max-width: 40%;
+    max-width: 30%;
     float: right;
-   font-size: 1.2em;
-}
-    
-@media screen and (min-width: 300px) and (max-width: 380px) {
-    .header-top {
-        height: 5vh;
-    }
-    h5 {
-         font-size: 0.5em;
-    }
-    .header-scroll {
-        font-size: 0.8em;
-    }
-    .fa-angle-down {
-        font-size: 0.5em;
-    }
-     .doublu-w {
-        left: 35%;
-        font-size: 7rem;
-    }
-    .promo-icons {
-    width: 20%;
-    font-size: 1.2rem;
-    }
-    
-    .promo-flex h4 {
-        font-size: 1em;
-        line-height: 10px;
-    }
-    .promo-flex p {
-        line-height: 10px;
-    }
-    .promo-flex {
-       width: 90%; 
-    }
-    .ofer-akita,
-    .ofer-dog {
-       padding: 0; 
-    }
-   .ofer-akita h3,
-   .ofer-dog h3 {
-    font-size: 0.5em;
-       margin: 0;
-    }
-    .akita-text,
-    .dog-text {
-        width: 95%;
-    }
-    .akita-text p,
-    .dog-text p { 
-      font-size: 0.6em;  
-      line-height: 10px;
-    }
-    .blog-b {
-        left: 40%;
-        font-size: 7em;
-    }
-    .blog-bottom p {
-        text-align: justify;
-        line-height: 10px;
-    }
-    .action-right .action-icons i,
-    .action-left .action-icons i{
-        font-size: 2.3em;
-    }
-    .action-left .action-icons i {
-        left: 13%;
-    }
-    .key-left {
-        width: 40%;
-    }
-    .key-left p {
-        line-height: 10px;
-        font-size: 0.8em;
-    }
-    .key-right {
-        width: 40%;
-        align-self: center;
-    }
-      .team-header .big-t, .big-c {
-        left: 40%;
-        font-size: 7rem;
-    } 
-    .team-absolute {
-        left: 10%;
-        margin-top: -20%;
-        padding: 0; 
-        font-size: 0.5em;
-        text-align: center;
-    }
-    .team-absolute h3 {
-        font-size: 0.9em;
-    }
-    .team-absolute h4 {
-        margin: 0;
-    }    
-}
-@media screen and (min-width: 380px) and (max-width: 550px) {
-    .header-top {
-        height: 5vh;
-    }
-    h5 {
-         font-size: 0.7em;
-    }
-    .header-scroll {
-        font-size: 0.8em;
-    }
-    .fa-angle-down {
-        font-size: 0.5em;
-    }
-     .doublu-w {
-        font-size: 7rem;
-    }
-    .promo-icons {
-    width: 20%;
-    font-size: 1.3rem;
-    }
-    
-    .promo-flex h4 {
-        font-size: 1.2em;
-        line-height: 10px;
-    }
-    .promo-flex p {
-        line-height: 10px;
-    }
-    .promo-flex {
-       width: 90%; 
-    }
-    .ofer-akita,
-    .ofer-dog {
-       padding: 0; 
-    }
-   .ofer-akita h3,
-   .ofer-dog h3 {
-       margin: 0;
-    font-size: 1em;
-    }
-    .akita-text,
-    .dog-text {
-        width: 95%;
-    }
-    .akita-text p,
-    .dog-text p { 
-      font-size: 0.8em;  
-      line-height: 13px;
-    }
-    .blog-b {
-        left: 45%;
-        font-size: 7em;
-    }
-    .blog-bottom p {
-        text-align: justify;
-        line-height: 10px;
-    }
-    .action-right .action-icons i,
-    .action-left .action-icons i{
-        font-size: 2.3em;
-    }
-    .action-left .action-icons i {
-        left: 13%;
-    }
-    .key-left {
-        width: 40%;
-    }
-    .key-left p {
-        line-height: 10px;
-        font-size: 0.8em;
-    }
-    .key-right {
-        width: 40%;
-        align-self: center;
-    }
-      .team-header .big-t, .big-c {
-        left: 45%;
-        font-size: 8rem;
-    } 
-    .team-absolute {
-        left: 10%;
-        margin-top: -20%;
-        padding: 0; 
-        font-size: 0.6em;
-        text-align: center;
-    }
-    .team-absolute h3 {
-        font-size: 1em;
-    }
-    .team-absolute h4 {
-        margin: 0;
-    }  
-}
-
-@media screen and (min-width: 550px) and (max-width: 770px) {
-    .promo-icons {
-        width: 20%;
-    font-size: 2rem;
-    }
-     .header-round {
-        padding: 5%;
-    }
-    .header-top {
-        height: 6.5vw;
-    }
-     .doublu-w {
-         left: 40%;
-        font-size: 8em;
-    }
-      .ofer-akita,
-       .ofer-dog {
-       padding: 0; 
-    }
-    .ofer-akita h3,
-    .ofer-dog h3 {
     font-size: 1.2em;
-    }
-    .akita-text,
-    .dog-text {
-      font-size: 0.7em;  
-      line-height: 10px;
-    }
-      .team-absolute {
-        left: 1%;
-        margin-top: -20%;
-        padding: 0; 
-        font-size: 0.9em;
-        text-align: center;
-    }
-    .action-left .action-icons i {
-        left: 11%;
-    } 
-    .team-absolute h3 {
-        font-size: 0.9em;
-    }
-    .team-absolute h4 {
-        margin: 0;
-    }
-    .big-c {
-        left: 42%;
-    }
 }
-@media screen and (min-width: 770px) and (max-width: 1024px){
-      .promo-icons {
-    font-size: 2rem;
-    }
-     .header-round {
-        padding: 5%;
-    }
-     .doublu-w {
-         left: 43%;
-        font-size: 9em;
-    }
-      .ofer-akita,
-       .ofer-dog {
-       padding: 1% 0; 
-    }
-    .ofer-akita h3,
-    .ofer-dog h3 {
-    font-size: 1.5em;
-    }
-    .akita-text,
-    .dog-text {
-      font-size: 0.9em;  
-      line-height: 20px;
-    }
-    .action-left .action-icons i {
-        left: 13%;
-    }
-      .team-absolute {
-        left: 2%;
-        margin-top: -20%;
-        padding: 0; 
-        font-size: 1.2em;
-        text-align: center;
-    }
-    .team-absolute h3 {
-        font-size: 0.9em;
-    }
-    .team-absolute h4 {
-        margin: 0;
-    }
-    .big-c {
-        font-size: 9em;
-    }
-}
-@media screen and (min-width: 1024px) and (max-width: 1200px) {
-    body {
-        font-size: 15px;
-    }
-    .blog-top h2 {
-        margin: 6% auto;
-    }
-    .team-absolute {
-        padding: 1% 10%;
-        font-size: 0.9em;
-    }
-    .header-two {
-        margin: 0 auto;
-        padding: 1% auto;
-    }
-    .two-double {
-        margin: 0;
-        padding: 0;
-    }
-    .doublu-w {
-        left: 43%;
-        font-size: 10rem;
-    }
-}
-@media screen and (min-width: 1200px) and (max-width: 1400px){
-    body {
-        font-size: 15px;
-    }
-     .doublu-w {
-         top: 15%;
-        left: 43%;
-        font-size: 13rem;
-    }
-    .two-double {
-        font-size: 2.5em;
-    }
-       .promo-icons {
-    font-size: 4em;
-    }
-     .promo-flex h4 {
-        font-size: 1.6em;
-        line-height: 15px;
-    }
-    .promo-flex p {
-        font-size: 1.2em;
-        line-height: 25px;
-    }
-    .akita-text,
-    .dog-text {
-      font-size: 1em;  
-      line-height: 25px;
-    }
-      .blog-top h2 {
-        margin: 5% auto;
-    }
-    .blog p,
-    .action p,
-    .key-left p {
-        font-size: 1em;
-        line-height: 25px;
-    }
-    .team-header .big-t {
-        left: 45%;
-        font-size: 10em;
-    }
-    .big-c,
-    .blog-b { 
-        font-size: 10em;
     
-    }
-}
-@media screen and (min-width: 1400px) {
-      body {
-        font-size: 15px;
-    }
-     .doublu-w {
-         top: 15%;
-        left: 44%;
-        font-size: 16rem;
-    }
-    .two-double {
-        font-size: 2.5em;
-    }
-       .promo-icons {
-    font-size: 4em;
-    }
-     .promo-flex h4 {
-        font-size: 1.8em;
-        line-height: 15px;
-    }
-    .promo-flex p {
-        font-size: 1.4em;
-        line-height: 30px;
-    }
-    .akita-text,
-    .dog-text {
-      font-size: 1.4em;  
-      line-height: 30px;
-    }
-      .blog-top h2 {
-        margin: 4% auto;
-    }
-    .blog p,
-    .action p,
-    .key-left p {
-        font-size: 1.5em;
-        line-height: 30px;
-    }
-    .team-header .big-t {
-        left: 45%;
-        font-size: 13em;
-    }
-    .big-c,
-    .blog-b { 
-        font-size: 12em;
-    
-    }
-}

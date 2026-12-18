@@ -1,25 +1,31 @@
+button {
+    cursor: pointer;
+}
+
+button:hover,
+a:hover {
+    opacity: 0.5;
+}
+
 @font-face {
-    font-family: YesevaOne; 
-    src: url(../fonts/YesevaOne.ttf); 
-    src: local(Yeseva One), url(../fonts/YesevaOne.ttf); /* Для остальных браузеров */
-   }
+    font-family: "Yeseva One";
+    src: local("Yeseva One"), url(../fonts/YesevaOne.ttf);
+}
 @font-face {
-    font-family: Montserrat; 
-    src: url(../fonts/Montserrat.ttf); 
-    src: local(Montserrat), url(../fonts/Montserrat.ttf); /* Для остальных браузеров */
-   }
+    font-family: Montserrat;
+    src: local("Montserrat"), url(../fonts/Montserrat.ttf);
+}
 @font-face {
-    font-family: MontserratBold; 
-    src: url(../fonts/MontserratBold.ttf); 
-    src: local(MontserratBold), url(../fonts/MontserratBold.ttf); /* Для остальных браузеров */
-   }
+    font-family: "Montserrat Bold";
+    src: local("MontserratBold"), url(../fonts/MontserratBold.ttf);
+}
 
 body {
     margin: 0;
     padding: 0;
     display: flex;
     flex-direction: column;
-    font-family: Montserrat;
+    font-family: Montserrat, sans-serif;
     font-size: 14px;
     background-color: #eff5fb;
 }
@@ -41,11 +47,10 @@ header {
     background-size: 100% 100%, 100% 100%;
 }
 .listMe {
-     display: flex;
+    display: flex;
     flex-direction: column;
     justify-content: flex-end;
     width: 6vw;
-     flex-direction: column;
     background: url(../img/listMe.png);
 }
 .contain-me,
@@ -62,7 +67,7 @@ header {
 .contain-list {
     position: relative;
     justify-content: space-around;
-     width: 40%;
+    width: 40%;
     height: 40%
 }
 .contain-me div,
@@ -95,7 +100,7 @@ span.rotate {
     font-size: 0.8vw;
     text-align: center;
 }
-.side img{
+.side img {
     width: 1vw;
 }
 .ellipse {
@@ -106,7 +111,7 @@ span.rotate {
     width: 1%;
     top: 3%;
     left: 30%;
-    content: "'";
+    content: '«';
     color: #fff;
     font-size: 1.7vw;
 }
@@ -114,13 +119,7 @@ span.rotate {
     animation: down 1s infinite alternate;
 }
 @keyframes down {
-    0% {
-        transform: translateY(-15px);
-    }
-    30% {
-        transform: translateY(-15px);
-    }
-     60% {
+    0%, 30%, 60% {
         transform: translateY(-15px);
     }
     80% {
@@ -147,7 +146,7 @@ span.rotate {
     font-size: 0.8vw;
     font-weight: 400;
 }
-.logo {
+.header-top div:nth-child(1) .logo {
     margin-top: 1vw;
     font-size: 1.3vw;
     font-weight: 700;
@@ -190,19 +189,22 @@ span.rotate {
     animation-iteration-count: infinite;
 }
 
+.popup {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
 .popup--unavailable {
     display: none;
 }
 fieldset {
     position: absolute;
+    right: 2px;
     width: 200px;
-    height: 130px;
     padding: 20%;
     text-align: center;
-      border-top-left-radius: 15px 50px;
-    border-bottom-left-radius: 15px 50px; 
-    border-bottom-right-radius: 15px 50px;
-    border-top-right-radius: 15px 50px;
+    border-radius: 15px 50px;
     background-image: linear-gradient(45deg, #f0bc80 0%, #ffe3a2 51%, #f0bc80 100%);
     border: 3px solid #deb880;
     color: #101942;
@@ -213,11 +215,8 @@ input[type="tel"] {
     height: 5vh;
     margin: 5% auto;
     padding: 5%;
-      border-top-left-radius: 15px 50px;
-    border-bottom-left-radius: 15px 50px; 
-    border-bottom-right-radius: 15px 50px;
-    border-top-right-radius: 15px 50px; 
-     box-sizing: border-box;
+    border-radius: 15px 50px;
+    box-sizing: border-box;
 }
 .close-form {
     position: absolute;
@@ -228,11 +227,10 @@ input[type="tel"] {
     background: transparent;
 }
 .close-form::after,
-.close-form::before{
+.close-form::before {
     position: absolute;
     content: '|';
     top: 2px;
-    
     height: 30px;
     color: #fff;
 }
@@ -251,15 +249,11 @@ input[type="tel"] {
     margin: 2% auto;
     box-shadow: 0 2px 0 #ffe3a2;
     background-image: linear-gradient(45deg, #f0bc80 0%, #ffe3a2 51%, #f0bc80 100%);
-    border-top-left-radius: 15px 50px;
-    border-bottom-left-radius: 15px 50px; 
-    border-bottom-right-radius: 15px 50px;
-    border-top-right-radius: 15px 50px;
-    border-top: 4px solid radial-gradient(0px 0px at 169.96% 19975%, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+    border-radius: 15px 50px;
     border-bottom: 4px solid #d1aa6f;
     text-shadow: 0 2px 0 rgba(255, 255, 255, 0.8);
     color: #19273e;
-    font-family: MontserratBold;
+    font-family: "Montserrat Bold", sans-serif;
     font-size: 1vw;
     font-weight: bold;
 }
@@ -267,18 +261,12 @@ input[type="tel"] {
     width: 100%;
     font-size: 1.6em;
     line-height: 28px;
-    
 }
 .form--unavailable {
     display: none;
 }
 @keyframes rotate {
-    0%,
-    20%,
-    50%,
-    65%,
-    70%,
-    75% {
+    0%, 20%, 50%, 65%, 70%, 75% {
         transform: rotate(0deg);
     }
     80% {
@@ -291,7 +279,7 @@ input[type="tel"] {
         transform: rotate(-40deg);
     }
     100% {
-         transform: rotate(360deg);
+        transform: rotate(360deg);
     }
 }
 
@@ -300,13 +288,13 @@ input[type="tel"] {
     margin: 4vw 13.5vw;
 }
 h1 {
-   margin: 0;
-   font-family: YesevaOne;
-   font-size: 2.8vw;
-   font-weight: 400;
+    margin: 0;
+    font-family: "Yeseva One", sans-serif;
+    font-size: 2.8vw;
+    font-weight: 400;
 }
 
-.header-bottom ul{
+.header-bottom ul {
     margin: 0;
     padding: 0;
 }
@@ -317,7 +305,6 @@ header li {
     padding: 0% 2%;
     font-size: 0.9vw;
     list-style: none;
-    
 }
 header li::before {
     position: absolute;
@@ -328,9 +315,9 @@ header li::before {
     content: '';
     background: url(../img/curve.png) no-repeat;
 }
-.header-bottom h5 {
+.header-bottom h2 {
     margin: 1.5vw 0;
-    font-family: Montserrat;
+    font-family: Montserrat, sans-serif;
     font-size: 1.2vw;
     color: #deb980;
 }
@@ -341,15 +328,11 @@ header li::before {
     margin-left: 2%;
     box-shadow: 0 2px 0 #ffe3a2;
     background-image: linear-gradient(45deg, #f0bc80 0%, #ffe3a2 51%, #f0bc80 100%);
-    border-top-left-radius: 15px 50px;
-    border-bottom-left-radius: 15px 50px; 
-    border-bottom-right-radius: 15px 50px;
-    border-top-right-radius: 15px 50px;
-    border-top: 4px solid radial-gradient(0px 0px at 169.96% 19975%, #ffffff 0%, rgba(255, 255, 255, 0) 100%);
+    border-radius: 15px 50px;
     border-bottom: 4px solid #d1aa6f;
     text-shadow: 0 2px 0 rgba(255, 255, 255, 0.8);
     color: #19273e;
-    font-family: MontserratBold;
+    font-family: "Montserrat Bold", sans-serif;
     font-size: 1vw;
     font-weight: bold;
 }
@@ -363,8 +346,8 @@ header li::before {
 .promo h2 {
     margin-top: 5%;
     font-size: 2.3vw;
-    font-family: "Yeseva One";
-    color:#fff;
+    font-family: "Yeseva One", sans-serif;
+    color: #fff;
 }
 h3 {
     margin-top: -2%;
@@ -373,11 +356,11 @@ h3 {
     font-weight: 400;
 }
 .beige {
-    color: #deb980;;
+    color: #deb980;
 }
 .partners,
-.specifications{
-     display: flex;
+.specifications {
+    display: flex;
     justify-content: center;
     margin-bottom: 3%;
 }
@@ -395,10 +378,11 @@ h3 {
     width: 25%;
     text-align: center;
 }
-.partners div p {
+.partners p {
+    text-align:center;
     width: 80%;
     margin: 15% auto;
-    font-size: 1vw;
+    font-size: 10px;
 }
 .partners img {
     height: 6vh;
@@ -428,7 +412,7 @@ h3 {
     width: 40%;
     margin: 5% auto 1%;
     font-size: 2.2vw;
-    font-family: "Yeseva One";
+    font-family: "Yeseva One", sans-serif;
     line-height: 30px;
     color: #1d3b5f;
 }
@@ -439,19 +423,19 @@ h3 {
     width: 65%;
     margin: 2% auto;
 }
-.certificate-contain  div {
+.certificate-contain div {
     width: 30%;
-    margin: 3% 0;
+    margin: 3% auto;
 }
-.certificate-contain  div p {
+.certificate-contain p {
     width: 80%;
     margin: auto;
     text-align: left;
     font-size: 1.1vw;
     color: #1d3b5f;
 }
-.certificate-contain  strong {
-    font-family: "Montserrat - Bold";
+.certificate-contain strong {
+    font-family: "Montserrat Bold", sans-serif;
     font-size: 1.2vw;
     color: #1d3b5f;
 }
@@ -468,140 +452,96 @@ footer div {
     margin: 1% auto;
     font-size: 1vw;
 }
-@media screen and (min-width: 300px) and (max-width: 500px){
-    .ellipse::after {
-        left: 35%;
-        top: 40%;
-    }
+
+
+
+@media screen  and (max-width: 600px) {
     header li::before {
-       background-size: 40%;
         top: -10px;
-    } 
-    .partners img {
-        height: 2.5vh; 
-    }
-    .certificate h2 {
-        line-height: 12px;
     }
     fieldset {
-    right: 1px;
-    width: 100px;
-    height: 90px;
-    padding: 10%;
-    z-index: 2;
-        box-sizing: border-box;
-    
-}
-input[type="tel"] {
-    height: 2vh;
-    padding-left: 5%;
-}
-
-.send-form {
-    width: 15vw;
-    height: 6vh;
-  font-size: 2vw;
-    font-weight: bold;
-}
-
-}
-@media screen and (min-width: 500px) and (max-width: 770px){
-     .ellipse::after {
-        top: 20%;
-    }
-    header li::before {
-       background-size: 55%;
-       top: -10px;
-    } 
-    .partners img {
-        height: 4vh; 
-    }
-    .certificate h2 {
-        line-height: 18px;
-    }
-    fieldset {
-    width: 150px;
-    height: 90px;
-    padding: 10%;
-    z-index: 2;
-    box-sizing: border-box;
-    }
-    form {
-         box-sizing: border-box;
-   
+        padding: 10%;
+        z-index: 2;
     }
     input[type="tel"] {
-    height: 2vh;
-    padding-left: 5%;
-}
-
-.send-form {
-    width: 15vw;
-    height: 7vh;
-  font-size: 2vw;
-    font-weight: bold;
-}
-}
-@media screen and (min-width: 771px) and (max-width: 1023px){
-     .ellipse::after {
-    }
-    header li::before {
-       background-size: 70%;
-       top: -10px;
-    } 
-    .partners img {
-        height: 6vh; 
-    }
-    .certificate h2 {
-        line-height: 24px;
+        height: 2vh;
+        padding-left: 5%;
     }
     .send-form {
-    width: 15vw;
-    height: 7vh;
-  font-size: 2vw;
-    font-weight: bold;
-}
-}
-@media screen and (min-width: 1024px) and (max-width: 1280px){
-    header li::before {
-       background-size: 90%;
-       top: -15px;
-    } 
+        width: 15vw;
+        font-size: 2vw;
+    }
+    .partners {
+        width: 80%;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .partners div {
+        padding-top: 10px;
+        border: 2px solid #d1aa6f;
+        width: 100%;
+    }
     .partners img {
-        height: 6vh; 
+       width: 30%;
+       height: auto;
+    }
+     .partners p {
+        font-size: 18px;
+        margin: 2% auto;
+     }
+    .specifications {
+        flex-direction: column;
+    }
+
+    .shine {
+        width: 100%;
+    }
+    .certificate-contain {
+        width: 100%;
+        flex-direction: column;
+    }
+    .certificate-contain div {
+        width: 100%;
+    }
+    .certificate-contain p {
+        text-align:center;
+    }
+    .certificate-contain img {
+        width: 50%;
+}
+    .certificate-contain p {
+        font-size: 18px;
+    }
+}
+
+
+
+
+
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+    header li::before {
+        background-size: 90%;
+        top: -15px;
     }
     .certificate h2 {
         line-height: 27px;
     }
-        fieldset {
-    width: 250px;
-    height: 150px;
-}
-}
-@media screen and (min-width: 1180px) {
-     header li::before {
-       background-size: 100%;
-       top: -20px;
-    } 
-    .partners img {
-        height: 7vh; 
+    fieldset {
+        width: 250px;
     }
-        fieldset {
-    width: 280px;
-    height: 200px;
-}
 }
 
-@media screen and (min-width: 1600px) {
-     header li::before {
-       background-size: 100%;
-       top: -20px;
-    } 
-    .partners img {
-        height: 7vh; 
+
+@media screen and (min-width: 1280px) {
+    header li::before {
+        background-size: 100%;
+        top: -20px;
     }
-        fieldset {
-    width: 350px;
-    height: 270px;
+    .partners img {
+        height: 7vh;
+    }
+
 }
-}
+
+
+

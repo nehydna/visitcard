@@ -1,22 +1,16 @@
-@import url('../blocks/header/header.css');
+@import url("../blocks/main/main.css");
+@import url("../blocks/header/header.css");
+@import url("../blocks/content-block/content-block.css");
+@import url("../blocks/content-notes/content-notes.css");
+@import url("../blocks/gallery/gallery.css");
+@import url("../blocks/buttons/buttons.css");
+@import url("../blocks/explorer/explorer.css");
+@import url("../blocks/myskills/myskills.css");
+@import url("../blocks/footer/footer.css");
 
-
-@import url(../blocks/content-block/content-block.css);
-@import url(../blocks/gallery/gallery.css);
-@import url(../blocks/buttons/buttons.css);
-@import url(../blocks/explorer/explorer.css);
-
-@import url(../blocks/myskills/myskills.css);
-
-@import url(../blocks/footer/footer.css);
-
-@font-face {
-    font-family: "open-sans";
-         src: url("../fonts/Open_Sans/OpenSans-Regular.ttf") format("truetype");
-}
 @font-face {
     font-family: "gilda-display";
-         src: url("../fonts/gilda-display.ttf") format("truetype");
+    src: url("../fonts/gilda-display.ttf") format("truetype");
 }
 
 html, body {
@@ -26,6 +20,7 @@ html, body {
     font-size: 16px;
     color: #686868;
 }
+
 .container {
     display: flex;
     flex-flow: column nowrap;
@@ -49,19 +44,23 @@ p, li {
 li {
     position: relative;
     padding: 0;
-   list-style: none;
-   color: #686868;
-    
+    list-style: none;
+    color: #686868;
 }
+
 li::before {
-       content: '';
-      display: block;
-      width: 0;
-      height: 0;
-      border-style: solid;
-      border-color: transparent rgba(87, 118, 136);
-      border-width: 5px 0 5px 20px;
-      position: absolute;
-      left: -30px;
-      top: 6px;
+    content: '';
+    display: block;
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-color: transparent rgba(87, 118, 136);
+    border-width: 5px 0 5px 20px;
+    position: absolute;
+    left: -30px;
+    top: 6px;
+}
+
+button:hover{
+    opacity: 0.5;
 }

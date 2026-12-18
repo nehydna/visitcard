@@ -21,6 +21,9 @@
      box-shadow: 15px 15px 20px rgba(181, 203, 221, 0.8),
         -15px -15px 20px rgba(181, 203, 221, 0.8);
 }
+.photos a:hover {
+    opacity: 1;
+}
 .galery .photos .photos-active {
     opacity: 1;
     z-index: 1;

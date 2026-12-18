@@ -1,0 +1,34 @@
+@font-face {
+    font-family: "Fivosansheavy";
+    src:
+        url("Fivosansheavy.woff2") format("woff2"),
+        url("Fivosansheavy.woff") format("woff"),
+        url("Fivosansheavy.ttf") format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Fivosansbold";
+    src:
+        url("Fivosansbold.woff2") format("woff2"),
+        url("Fivosansbold.woff") format("woff"),
+        url("Fivosansbold.ttf") format("truetype");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Fivosanslight";
+    src:
+        url("Fivosanslight.woff2") format("woff2"),
+        url("Fivosanslight.woff") format("woff"),
+        url("Fivosanslight.ttf") format("truetype");
+    font-display: swap;
+}
+@font-face {
+    font-family: "Fivosansregular";
+    src:
+        url("Fivosansregular.woff2") format("woff2"),
+        url("Fivosansregular.woff") format("woff"),
+        url("Fivosansregular.ttf") format("truetype");
+    font-display: swap;
+}
