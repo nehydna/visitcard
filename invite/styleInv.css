@@ -10,22 +10,6 @@ p {
     padding: 0;
 }
 
-@font-face{
-font-family: 'Gotham-Bold';
-src: url("Fonts/Gotham/Gotham-Bold.otf") format('opentype');
-}
-
-@font-face{
-font-family: 'MyriadPro-Black';
-src: url("Fonts/MyriadPro/MyriadPro-Black.ttf") format('truetype');
-}
-
-@font-face{
-font-family: 'Roboto-Bold';
-src: url("Fonts/Roboto/Roboto-Bold.ttf") format('truetype');
-}
-
-
 html, body {
     color: #fff;
     font-family: "Gotham-Bold", "MyriadPro-Black", sans-serif;
