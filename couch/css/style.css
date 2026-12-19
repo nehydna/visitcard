@@ -43,7 +43,7 @@ header {
     left: 0;
     right: 0;
     bottom: 0;
-    background:url(../img/headerGradient.png) no-repeat, url(../img/Mask_Group_1.png) no-repeat;
+    background:url(../img/headerGradient.webp) no-repeat, url(../img/Mask_Group_1.webp) no-repeat;
     background-size: 100% 100%, 100% 100%;
 }
 .listMe {
@@ -51,7 +51,7 @@ header {
     flex-direction: column;
     justify-content: flex-end;
     width: 6vw;
-    background: url(../img/listMe.png);
+    background: url(../img/listMe.webp);
 }
 .contain-me,
 .contain-list {
@@ -313,7 +313,7 @@ header li::before {
     width: 20px;
     height: 20px;
     content: '';
-    background: url(../img/curve.png) no-repeat;
+    background: url(../img/curve.webp) no-repeat;
 }
 .header-bottom h2 {
     margin: 1.5vw 0;
@@ -393,14 +393,14 @@ h3 {
 .shine {
     padding-top: 8%;
     width: 25%;
-    background: url(../img/forPad.png) no-repeat;
+    background: url(../img/forPad.webp) no-repeat;
     background-size: 100% 100%;
     background-position: bottom;
     font-weight: 400;
 }
 .shine:last-child {
     padding-top: 5%;
-    background: url(../img/forGirl.png) no-repeat;
+    background: url(../img/forGirl.webp) no-repeat;
     background-size: 100% 120%;
     background-position: center;
     color: #deba80;

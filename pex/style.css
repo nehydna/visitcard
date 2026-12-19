@@ -44,7 +44,7 @@ h2 {
 
 header {
     padding: 20px 20px;
-    background: url(./img/header.png) no-repeat;
+    background: url(./img/header.webp) no-repeat;
     background-size: 100% 100%;
 }
 
@@ -133,7 +133,7 @@ input[type="search"] {
     position: relative;
     width: 100%;
     /* padding: 50px; */
-    background: url(img/darkforest.png) no-repeat;
+    background: url(img/darkforest.webp) no-repeat;
     background-size: 100% 100%;
      z-index: 1;
 }
@@ -186,7 +186,7 @@ input[type="search"] {
 
 .block4 {
     position: relative;
-    background: url(img/forest.png) no-repeat;
+    background: url(img/forest.webp) no-repeat;
     background-size: 100% 100%;
      z-index: 1;
 }
@@ -227,7 +227,7 @@ input[type="search"] {
 
 .block5 {
     position: relative;
-    background: url(img/food.png) no-repeat;
+    background: url(img/food.webp) no-repeat;
     background-size: 100% 100%;
      z-index: 1;
      padding: 50px;

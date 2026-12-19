@@ -68,7 +68,7 @@ main,
 }
 header {
     flex-direction: column; 
-    background:url(img/masterheader.png) no-repeat;
+    background:url(img/masterheader.webp) no-repeat;
     background-size: 100% 100%;
 }
 .header-top {
@@ -351,7 +351,7 @@ main {
 
 .key {
     justify-content: space-around;
-    background: url(img/blackpencil.png) no-repeat;
+    background: url(img/blackpencil.webp) no-repeat;
     background-size: cover;
 }
 .key-left {
@@ -466,7 +466,7 @@ main {
 }
 .form-register {
     flex-direction: column;
-    background-image: url(img/balckfooter.png);
+    background-image: url(img/balckfooter.webp);
     background-size: 100% 100%;
 }
 .form-top {

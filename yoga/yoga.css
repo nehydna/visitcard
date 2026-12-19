@@ -69,7 +69,7 @@ img {
 
 header {
     /* img/forHeader.png отсутствует в проекте */
-    background: url("img/forHeader.png") no-repeat;
+    background: url("img/forHeader.webp") no-repeat;
     background-size: 100% 100%;
 }
 
@@ -182,7 +182,7 @@ header {
  .article {
      width: 75%;
     margin: 15% auto;
-    background: url("img/articleBranch.png") no-repeat;
+    background: url("img/articleBranch.webp") no-repeat;
     background-size: 10%;
     background-position: 0 80%;
 }
@@ -215,7 +215,7 @@ header {
     left: -10%;
     width: 50px;
     height: 50px;
-    background: url("img/markList.png") no-repeat;
+    background: url("img/markList.webp") no-repeat;
 }
 
 .informing,
@@ -252,9 +252,9 @@ header {
 .benefits {
     width: 100%;
     background:
-        url("img/SmartObject.png") no-repeat,
-        url("img/benefitBranch.png") no-repeat,
-        url("img/SmartObject2.png") no-repeat;
+        url("img/SmartObject.webp") no-repeat,
+        url("img/benefitBranch.webp") no-repeat,
+        url("img/SmartObject2.webp") no-repeat;
     background-position: 0 0, 100% 18%, 100% 0;
 }
 
@@ -345,7 +345,7 @@ header {
     left: -35%;
     width: 35px;
     height: 35px;
-    background: url("img/mrkBlue.png") no-repeat;
+    background: url("img/mrkBlue.webp") no-repeat;
     background-size: 100%;
 }
 
@@ -355,7 +355,7 @@ header {
     left: -35%;
     width: 35px;
     height: 35px;
-    background: url("img/markPink.png") no-repeat;
+    background: url("img/markPink.webp") no-repeat;
     background-size: 100%;
 }
 
@@ -408,10 +408,10 @@ footer {
     padding: 5% 0 0;
     width: 100%;
     background:
-        url("img/footerEllipce.png") no-repeat,
-        url("img/shadowFooter.png") no-repeat,
-        url("img/articleBranch.png") no-repeat,
-        url("img/benefitBranch.png") no-repeat,
+        url("img/footerEllipce.webp") no-repeat,
+        url("img/shadowFooter.webp") no-repeat,
+        url("img/articleBranch.webp") no-repeat,
+        url("img/benefitBranch.webp") no-repeat,
         #68dffd;
     background-position: left, center, left, right;
     border-radius: 50% 50% 0 0;

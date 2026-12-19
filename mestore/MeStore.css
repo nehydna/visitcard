@@ -21,7 +21,7 @@ p {
 }
 
 .container {
-    background: url(image/container.png) no-repeat;
+    background: url(image/container.webp) no-repeat;
     background-size: cover;
 }
 
@@ -43,7 +43,7 @@ a {
 }
 
 header {
-    background: url(image/headerPicks.png) no-repeat, #bae9ff;
+    background: url(image/headerPicks.webp) no-repeat, #bae9ff;
     background-size: cover;
 }
 
@@ -106,7 +106,7 @@ header {
 
 .imagin {
     width: 100%;
-    background: url(image/woman.png) no-repeat;
+    background: url(image/woman.webp) no-repeat;
     background-position: right bottom;
     background-size: 40%;
 }
@@ -216,11 +216,11 @@ h1 {
 }
 
 .realisation-promo_girl {
-    background-image: url(image/bluehair.png);
+    background-image: url(image/bluehair.webp);
 }
 
 .realisation-promo_boy {
-    background-image: url(image/prBeard.png);
+    background-image: url(image/prBeard.webp);
 }
 
 .realisation-text {
@@ -382,7 +382,7 @@ h1 {
     width: 25%;
     margin: 2% auto;
     padding: 2%;
-    background: url(image/prPicks.png) no-repeat, #f9236f;
+    background: url(image/prPicks.webp) no-repeat, #f9236f;
     background-size: cover;
     background-position: center;
 }

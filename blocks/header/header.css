@@ -88,6 +88,7 @@
 
 .header__calendar {
     display: flex;
+    gap: 10px;
     justify-content: space-between;
     width: 70%;
     margin: 5% auto;
@@ -122,7 +123,7 @@
     }
     .link {
         font-size: 20px;
-        width: 15%;
+        width: 20%;
     }
     .link:nth-child(5) {
         display: none;

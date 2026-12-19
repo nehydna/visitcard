@@ -3,3 +3,9 @@
     max-width: 80%;
     margin: auto;
 }
+
+@media (max-width: 500px) {
+    .content-notes h2 {
+        font-size: 20px;
+    }
+}
